@@ -104,6 +104,7 @@ stp/
   docs/p1_evidence_recheck.md   P1 需求证据链独立复核
   docs/dual_mode_matrix.md      脚本/图双模式 parity 审计
   docs/0.3.0_backlog.md         0.3.0 可信执行债务与优先级
+  docs/PROJECT_CONTEXT.md       项目背景、设计决策、代码地图与交接说明
   bench/p1_benchmark.py    NFR-007 最小基准脚本
   bench/experiments/       E1–E7 实验脚本与汇总
   tests/             112 个 pytest 用例
@@ -113,7 +114,8 @@ P1 需求与验收编号的对应关系见 [`docs/p1_traceability.md`](docs/p1_t
 当前测试与基准结果见 [`docs/p1_acceptance_report.md`](docs/p1_acceptance_report.md)，
 双模式能力覆盖见 [`docs/dual_mode_matrix.md`](docs/dual_mode_matrix.md)，
 P1 证据链复核见 [`docs/p1_evidence_recheck.md`](docs/p1_evidence_recheck.md)，
-下一阶段债务清单见 [`docs/0.3.0_backlog.md`](docs/0.3.0_backlog.md)。
+下一阶段债务清单见 [`docs/0.3.0_backlog.md`](docs/0.3.0_backlog.md)，
+项目背景与接手说明见 [`docs/PROJECT_CONTEXT.md`](docs/PROJECT_CONTEXT.md)。
 实验脚本与结果见 [`bench/experiments/README.md`](bench/experiments/README.md)，
 汇总报告见 [`bench/experiments/results/summary_all.md`](bench/experiments/results/summary_all.md)。
 
